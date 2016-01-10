@@ -2,7 +2,7 @@
 
 The library provides a useful static wrapper around the `Microsoft.Framework.Configuration` group of classes enabling easy application wide access via static helpers. Developers still get to enjoy the freedom offered by Microsoft's new configuration layer such as being able to register as many different combination of configuration sources as you desire.
 
-This is primary aimed at those who want easy access to application configuration without having to write their own helpers or use dependency injection
+This is primarily aimed at those who want easy access to application configuration without having to write their own helpers or use dependency injection
 
 To get started you define your configuration source as normal:
 
