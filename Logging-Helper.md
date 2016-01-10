@@ -1,4 +1,4 @@
-# Logging Helper
+# Logging Helper class
 
 The Dotnet Microservice library includes a Logging helper for those who want a simple logging system without bringing in external dependencies.
 
