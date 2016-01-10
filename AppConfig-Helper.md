@@ -1,4 +1,4 @@
-# Application configuration wrapper class
+# Application configuration helper class
 
 The library provides a useful static wrapper around the `Microsoft.Framework.Configuration` group of classes enabling easy application wide access via static helpers. Developers still get to enjoy the freedom offered by Microsoft's new configuration layer such as being able to register as many different combination of configuration sources as you desire.
 
